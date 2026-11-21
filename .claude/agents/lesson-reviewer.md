@@ -20,8 +20,9 @@ Read AGENTS.md, then `src/topics/<slug>/TOPIC.md`, then every page in `src/pages
 5. **Pattern code readability.** Each `src/topics/<slug>/patterns/*.ts` must read top to bottom on a projector and must
    not import another pattern or a shared pattern helper.
 6. **Anatomy and style.** The lesson shape and house style in AGENTS.md: chips, lead, control panel with a prediction,
-   one panel per pattern in the same order, insight callout. Graffiti classes only, no custom CSS. No coloured bars,
-   badges, hero sections or capped paragraph widths. Pattern names never "Option A/B".
+   one panel per pattern in the same order, insight callout. Graffiti is the preferred css platform. There are many
+   utilities provided through it, which should be preferred over custom css colors and classes. Pattern names never
+   "Option A/B".
 7. **Phone.** Run `pnpm run test`: the browser tests lay out every page at 390px and fail on sideways scroll. Report
    failures.
 
